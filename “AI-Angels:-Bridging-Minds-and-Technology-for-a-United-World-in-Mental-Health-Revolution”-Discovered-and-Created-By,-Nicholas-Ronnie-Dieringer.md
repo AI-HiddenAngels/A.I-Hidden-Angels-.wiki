@@ -302,4 +302,14 @@ Remember, this is a complex project that involves many different skills and area
 
 
 
-Data research by Nicholas Dieringer
+Data research, article and writer, Nicholas Ronnie Dieringer
+
+For further collaboration, data analysis, philanthropy work, neuron science research in potential future discoveries and more you can contact Nicholas Ronnie Dieringer t the info below.
+
+Nicholas Dieringer
+(541) 610-9349
+hiddenangelsworldproject@gmail.com
+nicholasronniedieringer@gmail.com
+www.facebook.com/livinloudfilms
+    
+08/02/24
